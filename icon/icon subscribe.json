@@ -1,0 +1,130 @@
+{
+  "name": "Paris0-0 QX Icons",
+  "description": "Icons from Paris0-0/QX/icon",
+  "icons": [
+    {
+      "name": "Auto",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/Auto.png"
+    },
+    {
+      "name": "Chinanet",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/Chinanet.png"
+    },
+    {
+      "name": "Direct",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/Direct.png"
+    },
+    {
+      "name": "ElectricBill",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/ElectricBill.png"
+    },
+    {
+      "name": "ElectricFee",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/ElectricFee.png"
+    },
+    {
+      "name": "Netease Music",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/Netease%20Music.png"
+    },
+    {
+      "name": "SSID",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/SSID.png"
+    },
+    {
+      "name": "Safari",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/Safari.png"
+    },
+    {
+      "name": "Unicom",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/Unicom.png"
+    },
+    {
+      "name": "Youtube",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/Youtube.png"
+    },
+    {
+      "name": "airport",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/airport.png"
+    },
+    {
+      "name": "buding",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/buding.png"
+    },
+    {
+      "name": "cherry",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/cherry.png"
+    },
+    {
+      "name": "cmcc",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/cmcc.png"
+    },
+    {
+      "name": "cmcc1",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/cmcc1.png"
+    },
+    {
+      "name": "door",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/door.png"
+    },
+    {
+      "name": "door1",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/door1.png"
+    },
+    {
+      "name": "downloadIcon 2",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/downloadIcon%202.png"
+    },
+    {
+      "name": "elm",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/elm.png"
+    },
+    {
+      "name": "grape",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/grape.png"
+    },
+    {
+      "name": "himaalaya",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/himaalaya.png"
+    },
+    {
+      "name": "home",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/home.png"
+    },
+    {
+      "name": "iPv6-color",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/iPv6-color.png"
+    },
+    {
+      "name": "iPv6",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/iPv6.png"
+    },
+    {
+      "name": "jd",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/jd.png"
+    },
+    {
+      "name": "kiwifruit",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/kiwifruit.png"
+    },
+    {
+      "name": "lemon",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/lemon.png"
+    },
+    {
+      "name": "orange",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/orange.png"
+    },
+    {
+      "name": "schedule",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/schedule.png"
+    },
+    {
+      "name": "tag",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/tag.png"
+    },
+    {
+      "name": "watermelon",
+      "url": "https://raw.githubusercontent.com/Paris0-0/QX/master/icon/watermelon.png"
+    }
+  ]
+}
